@@ -1,0 +1,17 @@
+import turtle
+
+tim = turtle.Turtle()
+tim.shape("turtle")
+tim.color("blue")
+tim.forward(100)
+tim.left(90)
+tim.forward(100)
+tim.right(90)
+tim.forward(100)
+tim.color("red")
+tim.forward(100)
+tim.left(90)    
+tim.forward(100)
+tim.right(90)   
+tim.forward(100)
+tim.color("green")
